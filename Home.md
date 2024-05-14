@@ -75,3 +75,65 @@ Se implementaron varios protocolos para mantener un estándar de red y minimizar
 El resultado del proyecto no cumplió con las expectativas debido a varios problemas encontrados durante su implementación, como el funcionamiento del servicio DHCP, las conexiones inalámbricas, parte del enrutamiento y la aplicación web utilizando Socket.
 
 ### **DOCUMENTACIÓN, ARCHIVOS .TXT Y LOG DE REUNIONES**
+
+
+### Swithces
+
+
+Switch>enable
+Switch#show running-config
+Building configuration...
+
+Current configuration : 2294 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname Switch
+!
+!
+!
+!
+!
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+spanning-tree vlan 1 priority 24576
+spanning-tree vlan 20 priority 28672
+spanning-tree vlan 55 priority 36864
+spanning-tree vlan 60 priority 40960
+!
+interface FastEthernet0/1
+ switchport trunk allowed vlan 99
+ switchport mode access
+!
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------Switch#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Fa0/1, Fa0/3, Fa0/4, Fa0/5
+                                                Gig0/1, Gig0/2
+20   GUEST                            active    Fa0/6, Fa0/7, Fa0/8, Fa0/9
+                                                Fa0/10
+50   INTERNAL                         active    Fa0/11, Fa0/12, Fa0/13, Fa0/14
+                                                Fa0/15
+55   SERVER                           active    Fa0/16, Fa0/17, Fa0/18, Fa0/19
+                                                Fa0/20
+60   VOIP                             active    Fa0/21, Fa0/22, Fa0/23, Fa0/24
+1002 fddi-default                     active    
+1003 token-ring-default               active    
+1004 fddinet-default                  active    
+1005 trnet-default                    active  
+
+
+
+
+
+###Log rueniones 
+
+
+
+
