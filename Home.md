@@ -132,7 +132,12 @@ VLAN Name                             Status    Ports
 
 
 
-###Log rueniones 
+### Log reuniones
+
+Primera Reunion : asignacion de Roles 
+                  Simon Montoya: Creacion del Cisco y asignacion de Vlanes, dhcp, dns, web y tracker 
+                  Juan felipe : Socket, aplicacion, conexiones seriales , enrutamiento
+
 
 
 
