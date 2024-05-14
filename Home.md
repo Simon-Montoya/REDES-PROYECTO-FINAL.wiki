@@ -28,17 +28,39 @@ El primer paso fue determinar la topología lógica y física de la red. Se iden
 - 1 teléfono IP
 - 1 puerta, lámpara y ventana inteligente
 
+![Captura de pantalla 2024-05-14 171239](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/79d7249c-161c-4d69-8126-d3c248827e7a)
+
+
+
+![Captura de pantalla 2024-05-14 171107](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/b9f6839d-e60a-4ccd-ac6a-a13e5b0271db)
+
+![ROUTER CLARO](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/603423bc-72db-40bd-afc9-3fa5d158645c)
+
+![ROUTER MOVISTAR](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/073ca349-a168-4609-8763-7ebb50352d27)
+
+![ROUTER INTERNET](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/665f7b2d-373c-4972-b270-ab2d40a8de67)
+
+
 ### **ESQUEMA DE DIRECCIONAMIENTO Y SUBNETEO**
 
 Se llevó a cabo el Subneteo necesario para cada una de las VLAN dentro del hospital, así como para las redes intermedias de las conexiones seriales, los servidores y la red SOHO.
+
+![Captura de pantalla 2024-05-14 170321](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/fb0df0b1-a668-4df4-97f9-a3f429c78456)
+
 
 ### **SERVICIOS REQUERIDOS**
 
 Se habilitaron varios servicios para el funcionamiento óptimo de la red:
 
 - DNS: Para que tanto el personal del hospital como los pacientes pudieran acceder a la página web sin necesidad de conocer su dirección lógica.
+![DNS FINAL REDES](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/35817fbc-3521-4b43-a235-5fef3e2282b2)
+
 - DHCP: Se generó un pool de direcciones IP para cada una de las VLAN de la red del hospital. El servicio DHCP asignaba automáticamente una dirección IP a cada nodo terminal según la VLAN a la que perteneciera.
+![DHCP REDES](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/01b3e78d-3690-4114-9165-ddc2834d4f7d)
+
 - HTTP: Se utilizó el servicio web HTTP para almacenar la información de la página web y entregarla cuando fuera solicitada por el servidor DNS.
+![WEB REDES](https://github.com/Simon-Montoya/REDES-PROYECTO-FINAL/assets/159563090/3f719056-8414-4632-a251-d2dbed9e190d)
+
 
 ### **PROTOCOLOS**
 
