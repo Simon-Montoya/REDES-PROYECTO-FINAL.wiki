@@ -135,8 +135,12 @@ VLAN Name                             Status    Ports
 ### Log reuniones
 
 Primera Reunion : asignacion de Roles 
-                  Simon Montoya: Creacion del Cisco y asignacion de Vlanes, dhcp, dns, web y tracker 
-                  Juan felipe : Socket, aplicacion, conexiones seriales , enrutamiento
+                  Simon Montoya: Creacion del Cisco y asignacion de Vlanes, dhcp, dns, web y subneteo
+                  Juan felipe : Socket, aplicacion, conexiones seriales , enrutamiento y tracker 
+
+Segunda Reunión : Avances y corrección de problemas
+
+Tercera Reunión: pulir detalles y acabar con la documentacion y el proyecto de cisco
 
 
 
